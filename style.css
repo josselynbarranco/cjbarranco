@@ -191,7 +191,7 @@ nav a {
 
 .profile-photo {
     width: min(200px,50%);
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 1 / 4;
 
     object-fit: cover;
     object-position: center;
