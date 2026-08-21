@@ -189,25 +189,14 @@ nav a {
     align-items: center;
 }
 
-.photo-placeholder {
+.profile-photo {
     width: min(350px, 90%);
-
     aspect-ratio: 3 / 4;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    object-fit: cover;
+    object-position: center;
 
-    background: var(--surface);
-}
-
-.photo-placeholder span {
-    color: var(--accent);
-
-    font-size: 64px;
-    font-weight: 300;
-
-    letter-spacing: -0.05em;
+    display: block;
 }
 
 
