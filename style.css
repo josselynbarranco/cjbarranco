@@ -190,13 +190,15 @@ nav a {
 }
 
 .profile-photo {
-    width: min(200px,50%);
-    aspect-ratio: 1 / 4;
+    width: 180px;
+    height: 230px;
 
     object-fit: cover;
     object-position: center;
 
     display: block;
+
+    margin: 0 auto;
 }
 
 
