@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 112">
+  <defs>
+    <g id="arm">
+      <path d="M56 45V20 M49 15v5h14v-5" fill="none" stroke="#526b83"
+            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="44" y="5" width="10" height="10" rx="1.5" fill="#c2d9e9" stroke="#526b83" stroke-width="1.4"/>
+      <rect x="58" y="5" width="10" height="10" rx="1.5" fill="#f3f7fa" stroke="#526b83" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <use href="#arm"/>
+  <use href="#arm" transform="rotate(90 56 56)"/>
+  <use href="#arm" transform="rotate(180 56 56)"/>
+  <use href="#arm" transform="rotate(270 56 56)"/>
+  <circle cx="56" cy="56" r="13" fill="#234366"/>
+</svg>
