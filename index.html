@@ -26,7 +26,22 @@
     <img class="portrait" src="josselyn.jpg" alt="Josselyn Barranco" width="360" height="480">
   </div></section>
   <section class="wrap section about" id="about" aria-labelledby="about-title">
-    <div class="art" aria-hidden="true"><div class="plot"><b class="top-left"></b><b class="top-right"></b><b class="bottom-left"></b><b class="bottom-right"></b><img src="superficie.svg" alt=""></div></div>
+    <fieldset class="research-visual">
+      <legend class="sr-only">Research illustration</legend>
+      <input type="radio" name="illustration" id="viz-distribution" checked>
+      <label for="viz-distribution">Distribution</label>
+      <input type="radio" name="illustration" id="viz-experiment">
+      <label for="viz-experiment">Experiment</label>
+      <div class="visual-frame">
+        <figure class="distribution-view">
+          <img src="superficie.svg" width="520" height="380" alt="A blue wireframe distribution.">
+        </figure>
+        <figure class="experiment-view">
+          <img src="random-assignment.svg" width="520" height="380" alt="Each line follows one participant from a shared pool into either the treatment or the control group.">
+          <figcaption>Random assignment</figcaption>
+        </figure>
+      </div>
+    </fieldset>
     <div><h2 id="about-title">About me</h2>
       <p>I’m an economist in Mexico City. I teach and direct the undergraduate economics program at Tecnológico de Monterrey’s Santa Fe campus. I earned my B.A. and M.S. in Economics at El Colegio de México.</p>
       <p>My research in Mexico looks at gender, education, and discrimination through decisions people make in everyday life, from where to apply to university to whom to match with on a dating app.</p>
@@ -40,6 +55,26 @@
       <h3><a href="https://doi.org/10.1111/ssqu.70175">What Moves Love? Skin-Tone Discrimination in the Dating Market in Mexico</a></h3>
       <p>With Raymundo Campos-Vázquez. We examine how skin tone shapes men’s responses to dating profiles in Mexico and whether those patterns differ by the men’s own skin tone or education.</p>
       <a class="text-link" href="https://doi.org/10.1111/ssqu.70175">Read the paper</a>
+      <figure class="wave-figure" id="experiment-design" aria-labelledby="wave-caption">
+        <figcaption id="wave-caption">How the profiles rotated</figcaption>
+        <p>Two profiles appeared in each city per wave. The pairs rotated across four waves.</p>
+        <div class="wave-interactive" hidden>
+          <label for="study-wave">Wave</label>
+          <select id="study-wave"><option value="0">1 of 4</option><option value="1">2 of 4</option><option value="2">3 of 4</option><option value="3">4 of 4</option></select>
+          <div class="city-grid" aria-live="polite"></div>
+        </div>
+        <div class="schedule">
+          <table aria-label="Profile pairs by city and wave">
+            <thead><tr><th scope="col">City</th><th scope="col">Wave 1</th><th scope="col">Wave 2</th><th scope="col">Wave 3</th><th scope="col">Wave 4</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Mexico City</th><td>P11 · P32</td><td>P22 · P41</td><td>P12 · P31</td><td>P21 · P42</td></tr>
+              <tr><th scope="row">Monterrey</th><td>P21 · P42</td><td>P11 · P32</td><td>P22 · P41</td><td>P12 · P31</td></tr>
+              <tr><th scope="row">Guadalajara</th><td>P12 · P31</td><td>P21 · P42</td><td>P11 · P32</td><td>P22 · P41</td></tr>
+              <tr><th scope="row">Tuxtla Gutiérrez</th><td>P22 · P41</td><td>P12 · P31</td><td>P21 · P42</td><td>P11 · P32</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </figure>
       <details class="design-note"><summary>Inside the experiment <span aria-hidden="true"></span></summary>
         <dl><dt>What varies?</dt><dd>The skin tone shown in the profile.</dd>
         <dt>What stays the same?</dt><dd>The other features of the dating profile.</dd>
@@ -81,5 +116,6 @@
   </section>
   <span>Josselyn Barranco</span>
 </div></footer>
+<script src="experiment-design.js" defer></script>
 </body>
 </html>
